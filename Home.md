@@ -1,4 +1,4 @@
-Welcome to the PipeLine wiki!
+# Welcome to the PipeLine Wiki!
 
 PipeLine is a node system application to manage visual effect productions. The goal is to cover most of the production aspect such as Show, Renders and Data.
 
