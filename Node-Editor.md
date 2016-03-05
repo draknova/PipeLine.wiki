@@ -16,3 +16,28 @@ The node system, even if represented as a point cloud, can also be resumed as a 
 * Keyframe: Advanced representation of the value
 
 Those 5 elements will be the main object to develop as core of the application
+
+## Object definition
+### Scene
+Like a node but with locked function
+* Children
+
+### Node
+* Name
+* Function
+* Inputs / Outputs
+* ParameterGroup
+
+### ParameterGroup
+Defined by the function & custom user parameters
+* ListOfParameter
+
+### Parameter
+* Name
+* Label
+* Keyframe
+* Flag (lock/disable/hidden)
+
+### Keyframe
+* Value
+* Expression
