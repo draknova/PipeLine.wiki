@@ -1,4 +1,4 @@
-* Home
+* [Home](wiki)
 * Panels
   * Introduction
   * Render Manager
