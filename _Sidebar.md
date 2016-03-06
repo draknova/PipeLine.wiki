@@ -4,7 +4,7 @@
   * [Render Manager](/draknova/PipeLine/wiki/Render-Manager)
   * [Data Manager](/draknova/PipeLine/wiki/Data-Manager)
   * [Show Manager](/draknova/PipeLine/wiki/Show-Manager)
-* Core
+* [Core](/draknova/PipeLine/wiki/Core)
   * Stucture
   * Node
   * Parameters
