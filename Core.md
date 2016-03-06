@@ -1,15 +1,13 @@
 # Introduction
-The main logic of the project will be based on a nodal system. The node editor will be one of the main panel of the application. It will be use to control most of the elements of project such as render jobs or task dependency. 
-In fact it will give access to all the logic of the application.
+The main logic of the project will be based on a nodal system. Later accessible by an interface name node editor. But it's important that the tool can work by it self without using any interface (offering more flexibility and control).
 
+To achieve that, we will need to build a core library, defining the node and the logic to evaluate it.
 
-# What to do
-It will require the development of two things: A logic system and a graphic representation of that system.
-For each element of the logic a graphical version should be created.
+This core will be then completed by a graphic library, converting most of the element to QT elements.
 
 ## Logic
 The node system, even if represented as a point cloud, can also be resumed as a simple folder hierarchy:
-* Scene: Contain multiples nodes
+* Scene: Root, contain multiples default nodes
 * Nodes: Which can contain other nodes, or simply be a function
 * ParameterGroup: Which can contain all the parameters
 * Parameter: Contain the values
